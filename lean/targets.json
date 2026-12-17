@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-122549-8FE1-ErdosLeastCommonMultipleTriplesInSetsOfPositiveNaturalDensity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "02bb236da91f33c1a48849dcf4b7543479b8b457fb4eea5a0648f89fc8e63320",
+      "source": {
+        "revision": "1803f3b29e56cfdcb519a93a4a7fceb9a6a4c6d7",
+        "path": "README.md",
+        "sha256": "639dcaab22150dbda3936d29126cffb2710672a5c39da975d758206b4b82fbff",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Part I, item 26, printed p. 236 (PDF p. 16), paragraph immediately after (I.26.2), sentence beginning “It is an open problem if three distinct a’s exist satisfying”.",
+        "prior_credit": "Paul Erdős posed the question. Erdős Problems 447 and 487 trace the affirmative answer to Daniel Kleitman’s union-free bound. Aristotle and Boris Alexeev formalized the affirmative result for positive lower density."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $A\\subseteq\\mathbb{Z}_{>0}$ have positive natural density. Must there be three pairwise distinct elements $a,b,c\\in A$ with $\\operatorname{lcm}(a,b)=c$?",
+          "title": "Erdős Problem 487 on least common multiple triples in sets of positive natural density",
+          "value": "The target records the original existence question with an ordinary positive counting limit. The three witnesses are distinct members of the set, and the third is the least common multiple of the first two."
+        },
+        "zh": {
+          "statement": "设正整数集合 $A\\subseteq\\mathbb{Z}_{>0}$ 具有正自然密度。其中是否必有三个两两不同的元素 $a,b,c\\in A$，使得 $\\operatorname{lcm}(a,b)=c$？",
+          "title": "埃尔德什问题 487 中的正自然密度集合与最小公倍数三元组",
+          "value": "该目标用趋于正实数的通常计数极限表述原文的存在性问题。三个见证是集合中两两不同的元素，第三个是前两个的最小公倍数。"
+        }
+      }
+    }
+  }
 }
